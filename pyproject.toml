@@ -1,0 +1,29 @@
+[project]
+name = "local-translate"
+version = "0.1.0"
+description = "Real-time medical speech translation running entirely on Apple Silicon"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "mlx-audio @ git+https://github.com/Blaizzy/mlx-audio.git@main",
+    "mlx-lm>=0.20.0",
+    "voxmlx>=0.0.2",
+    "sounddevice>=0.5.0",
+    "soundfile>=0.12.0",
+    "onnxruntime>=1.18.0",
+    "misaki[en]>=0.9.0",
+    "spacy>=3.8.0",
+    "scipy>=1.11.0",
+]
+
+[tool.uv]
+prerelease = "allow"
+no-binary-package = ["thinc", "spacy"]
+
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata]
+allow-direct-references = true
