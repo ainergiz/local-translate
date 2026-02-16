@@ -1,14 +1,12 @@
+## Demo
+
+https://github.com/user-attachments/assets/e7d9c69a-aaaf-4ec3-bc2f-bf44fd75c60d
+
 # Local Translate
 
 Real-time medical speech translation running entirely on your Mac. No cloud, no API keys, no data leaves your device.
 
 Speak English into your microphone, hear the Spanish translation spoken back. You get a written transcript of both sides for free.
-
-## Demo
-
-https://github.com/user-attachments/assets/demo.mp4
-
-<video src="demo.mp4" width="100%" controls></video>
 
 ## How it works
 
