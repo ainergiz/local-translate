@@ -4,17 +4,11 @@ Real-time medical speech translation running entirely on your Mac. No cloud, no 
 
 Speak English into your microphone, hear the Spanish translation spoken back. You get a written transcript of both sides for free.
 
-```
-Listening...
-  EN: Can you describe your symptoms for me?
-  ES: ¿Puede describirme sus síntomas?
-  [audio plays]
+## Demo
 
-Listening...
-  EN: I've been having headaches for about two weeks now.
-  ES: He tenido dolores de cabeza durante unas dos semanas.
-  [audio plays]
-```
+https://github.com/user-attachments/assets/demo.mp4
+
+<video src="demo.mp4" width="100%" controls></video>
 
 ## How it works
 
